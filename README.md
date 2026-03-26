@@ -60,6 +60,7 @@
 - [lightning-architecture-review](https://github.com/8144225309/superscalar-mcp/tree/master/skills/lightning-architecture-review) - Review Bitcoin Lightning Network protocol designs, compare channel factory approaches, and analyze Layer 2 scaling tradeoffs.
 - [Playwright Skill](https://github.com/testdino-hq/playwright-skill) - AI agent-ready Playwright skill with structured SKILL.md, test automation workflows, and MCP-compatible setup for real-world testing pipelines.
 - [Emblem AI Agent Wallet](https://github.com/EmblemCompany/Agent-skills/tree/main/skills/emblem-ai-agent-wallet) - Multi-chain crypto wallet management across 7 blockchains (Solana, Ethereum, Base, BSC, Polygon, Hedera, Bitcoin), swaps and transfers.
+- [AlterLab GameForge](https://github.com/AlterLab-IEU/AlterLab_GameForge) - 34 game development skills for Claude Code: studio management agents, dev workflow tools, and engine specialists for Godot, Unity, and Unreal. From concept to launch.
 
 
 ## 📊 Data & Analysis
@@ -84,6 +85,7 @@
 - [deep-research](https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research) - Execute autonomous multi-step research using Gemini Deep Research Agent for market analysis, competitive landscaping, and literature reviews.
 - [manus](https://github.com/sanjay3290/ai-skills/tree/main/skills/manus) - Delegate complex tasks to Manus AI agent for deep research, market analysis, product comparisons, stock analysis, and comprehensive report generation with parallel processing.
 - [paper-search](https://github.com/ykdojo/paper-search) - Search academic papers via OpenAlex (250M+ works, free, no API key needed). Find papers by keyword, look up details by DOI, with sorting and pagination.
+- [AlterLab Academic Skills](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills) - 186+ academic research skills covering bioinformatics, cheminformatics, data science, databases, clinical research, and scientific writing.
 
 
 ## ✍️ Writing & Research
@@ -98,6 +100,7 @@
 ## 📘 Learning & Knowledge  
 - [tapestry](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry) - Interlink and summarize related documents into knowledge networks.  
 - [ship-learn-next](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/ship-learn-next) - Skill to help iterate on what to build or learn next, based on feedback loops.
+- [AlterLab FC Skills](https://github.com/AlterLab-IEU/AlterLab-FC-Skills) - 72 skills for communication students covering PR & advertising, cinema, new media, visual design, research methods, and generative AI production.
 
 
 
